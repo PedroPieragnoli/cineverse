@@ -2,6 +2,7 @@
 
 **A SwiftUI movie browser on the TMDB API.**
 
+[![CI](https://github.com/PedroPieragnoli/cineverse/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/PedroPieragnoli/cineverse/actions/workflows/ci.yml)
 ![Swift 5](https://img.shields.io/badge/Swift-5-F05138?logo=swift&logoColor=white)
 ![iOS 18+](https://img.shields.io/badge/iOS-18%2B-000000?logo=apple&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?logo=swift&logoColor=white)
